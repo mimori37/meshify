@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "curry-authentic",
+    "name": "本格スパイスカレー",
+    "description": "スパイスから作る本格的なカレー。玉ねぎを飴色になるまで炒めることで深いコクが生まれます。時間はかかりますが、その分の価値がある一品です。",
+    "servings": 2,
+    "cookingTime": 60,
+    "category": "主菜",
+    "tags": ["本格", "スパイス", "高タンパク"],
+    "imageUrl": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "300g",
+        "notes": "一口大に切る"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "2個",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "トマト缶",
+        "amount": "1缶"
+      },
+      {
+        "name": "にんにく",
+        "amount": "2片",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "しょうが",
+        "amount": "1片",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "クミンシード",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "コリアンダーパウダー",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ターメリック",
+        "amount": "小さじ1/2"
+      },
+      {
+        "name": "カイエンペッパー",
+        "amount": "小さじ1/4",
+        "notes": "辛さはお好みで調整"
+      },
+      {
+        "name": "ガラムマサラ",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "プレーンヨーグルト",
+        "amount": "100g"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "水",
+        "amount": "200ml"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "フライパンに油を熱し、クミンシードを入れて香りを出す。"
+      },
+      {
+        "order": 2,
+        "description": "みじん切りにした玉ねぎを加え、中火で30分ほど炒めて飴色にする。"
+      },
+      {
+        "order": 3,
+        "description": "にんにく、しょうがを加えて1分炒める。"
+      },
+      {
+        "order": 4,
+        "description": "コリアンダー、ターメリック、カイエンペッパーを加えて香りを出す。"
+      },
+      {
+        "order": 5,
+        "description": "トマト缶を加えて5分ほど煮詰める。"
+      },
+      {
+        "order": 6,
+        "description": "鶏肉とヨーグルトを加えて混ぜる。"
+      },
+      {
+        "order": 7,
+        "description": "水を加えて弱火で15分煮込む。"
+      },
+      {
+        "order": 8,
+        "description": "ガラムマサラを加え、塩で味を調える。"
+      }
+    ],
+    "nutrition": {
+      "calories": 800,
+      "protein": 50,
+      "fat": 35,
+      "carbohydrates": 70,
+      "sugar": 18,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "curry-quick",
+    "name": "時短ヘルシーカレー",
+    "description": "市販のルーを使った時短カレー。鶏胸肉を使うことでヘルシーに、電子レンジを活用して調理時間を大幅に短縮しました。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "主菜",
+    "tags": ["時短", "低カロリー", "ヘルシー"],
+    "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "鶏胸肉",
+        "amount": "200g",
+        "notes": "一口大に切る"
+      },
+      {
+        "name": "カット野菜ミックス",
+        "amount": "1袋",
+        "notes": "玉ねぎ、人参、じゃがいも等"
+      },
+      {
+        "name": "市販カレールー",
+        "amount": "1/2箱",
+        "notes": "約50g"
+      },
+      {
+        "name": "水",
+        "amount": "400ml"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "鶏胸肉を耐熱容器に入れ、ラップをして電子レンジ600Wで5分加熱する。"
+      },
+      {
+        "order": 2,
+        "description": "鍋に水とカット野菜を入れて中火で10分煮る。"
+      },
+      {
+        "order": 3,
+        "description": "火を止めてカレールーを溶かす。"
+      },
+      {
+        "order": 4,
+        "description": "加熱した鶏肉を加えて再度5分煮込む。"
+      }
+    ],
+    "nutrition": {
+      "calories": 450,
+      "protein": 35,
+      "fat": 12,
+      "carbohydrates": 55,
+      "sugar": 12,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "pasta-tomato",
+    "name": "トマトパスタ",
+    "description": "シンプルなトマトソースのパスタ。トマトの酸味とにんにくの風味が食欲をそそります。短時間で作れて、栄養バランスも良い一品。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "主食",
+    "tags": ["主食", "時短", "洋食", "簡単"],
+    "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "スパゲッティ",
+        "amount": "200g"
+      },
+      {
+        "name": "トマト缶",
+        "amount": "1缶",
+        "notes": "400g"
+      },
+      {
+        "name": "にんにく",
+        "amount": "2片",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      },
+      {
+        "name": "バジル",
+        "amount": "適量",
+        "notes": "お好みで"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "鍋に湯を沸かし、塩を加えてパスタを茹でる。"
+      },
+      {
+        "order": 2,
+        "description": "フライパンにオリーブオイルとにんにくを入れて弱火で香りを出す。"
+      },
+      {
+        "order": 3,
+        "description": "トマト缶を加えて中火で5分煮る。"
+      },
+      {
+        "order": 4,
+        "description": "茹で上がったパスタを加えて和え、塩で味を調える。"
+      },
+      {
+        "order": 5,
+        "description": "お好みでバジルを散らす。"
+      }
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 16,
+      "fat": 14,
+      "carbohydrates": 84,
+      "sugar": 8,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "fried-rice",
+    "name": "シンプル炒飯",
+    "description": "冷やご飯を使った簡単炒飯。卵とネギのシンプルな味付けで、パラパラに仕上がります。残りご飯の活用にも最適。",
+    "servings": 2,
+    "cookingTime": 10,
+    "category": "主食",
+    "tags": ["時短", "簡単", "主食", "卵"],
+    "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "ご飯",
+        "amount": "2膳分",
+        "notes": "冷やご飯が最適"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "長ネギ",
+        "amount": "1/2本",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "塩・胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ2"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "フライパンに油を熱し、溶いた卵を入れて軽く混ぜる。"
+      },
+      {
+        "order": 2,
+        "description": "半熟状態でご飯を加えて強火で炒める。"
+      },
+      {
+        "order": 3,
+        "description": "ご飯がパラパラになったらネギを加えて炒める。"
+      },
+      {
+        "order": 4,
+        "description": "醤油、塩、胡椒で味を調える。"
+      }
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 16,
+      "fat": 18,
+      "carbohydrates": 62,
+      "sugar": 2,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "french-fries",
+    "name": "フライドポテト",
+    "description": "外はカリッと、中はホクホクのフライドポテト。じゃがいもを揚げるだけのシンプルな一品。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "副菜",
+    "tags": ["副菜", "揚げ物", "洋食", "人気"],
+    "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "じゃがいも",
+        "amount": "3個",
+        "notes": "中サイズ"
+      },
+      {
+        "name": "揚げ油",
+        "amount": "適量"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "じゃがいもを皮をむいてスティック状に切る。"
+      },
+      {
+        "order": 2,
+        "description": "水にさらして10分置き、水気を拭く。"
+      },
+      {
+        "order": 3,
+        "description": "160度の油で5分揚げ、一度取り出す。"
+      },
+      {
+        "order": 4,
+        "description": "180度に上げて2分揚げてカリッとさせる。"
+      },
+      {
+        "order": 5,
+        "description": "油を切って塩をふる。"
+      }
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 4,
+      "fat": 20,
+      "carbohydrates": 46,
+      "sugar": 2,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "tofu-stir-fry",
+    "name": "豆腐と野菜の炒め物",
+    "description": "豆腐と彩り野菜を使った、ヘルシーで栄養バランスの良い炒め物。植物性タンパク質とビタミンが豊富で、ご飯のおかずにぴったり。",
+    "servings": 2,
+    "cookingTime": 15,
+    "category": "主菜",
+    "tags": ["時短", "ヘルシー", "野菜", "高タンパク"],
+    "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "木綿豆腐",
+        "amount": "1丁",
+        "notes": "水切りして一口大に切る"
+      },
+      {
+        "name": "ピーマン",
+        "amount": "2個",
+        "notes": "乱切り"
+      },
+      {
+        "name": "人参",
+        "amount": "1/2本",
+        "notes": "短冊切り"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "みりん",
+        "amount": "大さじ1"
+      },
+      {
+        "name": "ごま油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "フライパンにごま油を熱し、豆腐を焼き色がつくまで焼く。"
+      },
+      {
+        "order": 2,
+        "description": "人参を加えて2分炒める。"
+      },
+      {
+        "order": 3,
+        "description": "ピーマンを加えて1分炒める。"
+      },
+      {
+        "order": 4,
+        "description": "醤油とみりんを加えて全体に絡める。"
+      }
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 18,
+      "fat": 16,
+      "carbohydrates": 18,
+      "sugar": 8,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "greek-yogurt-berries",
+    "name": "ギリシャヨーグルトとベリー",
+    "description": "高タンパクなギリシャヨーグルトに、抗酸化作用のあるベリーを添えたヘルシーデザート。はちみつの自然な甘さが引き立ちます。",
+    "servings": 1,
+    "cookingTime": 5,
+    "category": "デザート",
+    "tags": ["時短", "高タンパク", "デザート", "低カロリー", "ヘルシー"],
+    "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "ギリシャヨーグルト",
+        "amount": "150g",
+        "notes": "無糖"
+      },
+      {
+        "name": "冷凍ミックスベリー",
+        "amount": "50g",
+        "notes": "ブルーベリー、ラズベリー等"
+      },
+      {
+        "name": "はちみつ",
+        "amount": "小さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "器にギリシャヨーグルトを盛る。"
+      },
+      {
+        "order": 2,
+        "description": "冷凍ベリーをのせる（自然解凍でOK）。"
+      },
+      {
+        "order": 3,
+        "description": "はちみつをかけて完成。"
+      }
+    ],
+    "nutrition": {
+      "calories": 180,
+      "protein": 15,
+      "fat": 7,
+      "carbohydrates": 18,
+      "sugar": 16,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "spaghetti-carbonara",
+    "name": "カルボナーラ",
+    "description": "濃厚な卵とチーズのソースが絡む人気のパスタ。ベーコンの旨みと黒胡椒のアクセントが効いた一品。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "主食",
+    "tags": ["主食", "時短", "高タンパク", "洋食"],
+    "imageUrl": "https://images.unsplash.com/photo-1588013273468-315fd88ea34c?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "スパゲッティ",
+        "amount": "200g"
+      },
+      {
+        "name": "ベーコン",
+        "amount": "100g",
+        "notes": "1cm幅に切る"
+      },
+      {
+        "name": "卵",
+        "amount": "2個"
+      },
+      {
+        "name": "粉チーズ",
+        "amount": "大さじ4"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "パスタを袋の表示通りに茹でる。"
+      },
+      {
+        "order": 2,
+        "description": "ボウルに卵、粉チーズ、黒胡椒を混ぜる。"
+      },
+      {
+        "order": 3,
+        "description": "フライパンでベーコンを炒める。"
+      },
+      {
+        "order": 4,
+        "description": "茹でたパスタとベーコンをボウルに入れて卵液と和える。"
+      }
+    ],
+    "nutrition": {
+      "calories": 680,
+      "protein": 28,
+      "fat": 28,
+      "carbohydrates": 74,
+      "sugar": 3,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "caesar-salad",
+    "name": "シーザーサラダ",
+    "description": "シャキシャキのロメインレタスに濃厚なシーザードレッシングをかけた人気サラダ。クルトンとチーズがアクセント。",
+    "servings": 2,
+    "cookingTime": 10,
+    "category": "副菜",
+    "tags": ["副菜", "時短", "洋食", "サラダ"],
+    "imageUrl": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "ロメインレタス",
+        "amount": "1株",
+        "notes": "ざく切り"
+      },
+      {
+        "name": "マヨネーズ",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "粉チーズ",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "レモン汁",
+        "amount": "小さじ1"
+      },
+      {
+        "name": "クルトン",
+        "amount": "適量"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "ボウルにマヨネーズ、粉チーズ、レモン汁、黒胡椒を混ぜる。"
+      },
+      {
+        "order": 2,
+        "description": "レタスを加えて和える。"
+      },
+      {
+        "order": 3,
+        "description": "器に盛り、クルトンを散らす。"
+      }
+    ],
+    "nutrition": {
+      "calories": 220,
+      "protein": 6,
+      "fat": 18,
+      "carbohydrates": 10,
+      "sugar": 3,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "chicken-steak",
+    "name": "チキンステーキ",
+    "description": "ジューシーな鶏もも肉をこんがり焼いたボリューム満点の一品。ガーリックバター醤油ソースが食欲をそそります。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "主菜",
+    "tags": ["主菜", "高タンパク", "洋食", "ボリューム"],
+    "imageUrl": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "鶏もも肉",
+        "amount": "2枚",
+        "notes": "約400g"
+      },
+      {
+        "name": "にんにく",
+        "amount": "2片",
+        "notes": "薄切り"
+      },
+      {
+        "name": "バター",
+        "amount": "20g"
+      },
+      {
+        "name": "醤油",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩・胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "鶏肉に塩胡椒をふる。"
+      },
+      {
+        "order": 2,
+        "description": "フライパンに油を熱し、皮目から焼く（中火で5分）。"
+      },
+      {
+        "order": 3,
+        "description": "裏返して弱火で5分焼く。"
+      },
+      {
+        "order": 4,
+        "description": "にんにく、バター、醤油を加えて絡める。"
+      }
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 42,
+      "fat": 32,
+      "carbohydrates": 4,
+      "sugar": 2,
+      "fiber": 0
+    }
+  },
+  {
+    "id": "grilled-fish",
+    "name": "さばの塩焼き",
+    "description": "シンプルな塩焼きで魚の旨みを堪能。DHAやEPAが豊富で、健康にも良い定番の和食。",
+    "servings": 2,
+    "cookingTime": 15,
+    "category": "主菜",
+    "tags": ["主菜", "時短", "高タンパク", "和食", "魚"],
+    "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "さば",
+        "amount": "2切れ"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      },
+      {
+        "name": "大根おろし",
+        "amount": "適量"
+      },
+      {
+        "name": "レモン",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "さばの両面に塩をふり、10分置く。"
+      },
+      {
+        "order": 2,
+        "description": "グリルまたは魚焼き器で両面を焼く（片面5分ずつ）。"
+      },
+      {
+        "order": 3,
+        "description": "大根おろしとレモンを添えて完成。"
+      }
+    ],
+    "nutrition": {
+      "calories": 360,
+      "protein": 38,
+      "fat": 22,
+      "carbohydrates": 2,
+      "sugar": 1,
+      "fiber": 0
+    }
+  },
+  {
+    "id": "beef-steak",
+    "name": "ビーフステーキ",
+    "description": "シンプルに焼いた牛肉ステーキ。お好みの焼き加減で、肉の旨みを堪能できる贅沢な一品。",
+    "servings": 2,
+    "cookingTime": 15,
+    "category": "主菜",
+    "tags": ["主菜", "高タンパク", "洋食", "ボリューム"],
+    "imageUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "牛ステーキ肉",
+        "amount": "2枚",
+        "notes": "約300g"
+      },
+      {
+        "name": "塩",
+        "amount": "適量"
+      },
+      {
+        "name": "黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "にんにく",
+        "amount": "1片",
+        "notes": "薄切り"
+      },
+      {
+        "name": "バター",
+        "amount": "20g"
+      },
+      {
+        "name": "サラダ油",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "肉を常温に戻し、塩胡椒をふる。"
+      },
+      {
+        "order": 2,
+        "description": "フライパンを強火で熱し、油をひく。"
+      },
+      {
+        "order": 3,
+        "description": "肉を入れて片面2分ずつ焼く（ミディアムレア）。"
+      },
+      {
+        "order": 4,
+        "description": "にんにくとバターを加えて香りを出す。"
+      },
+      {
+        "order": 5,
+        "description": "5分休ませてから切り分ける。"
+      }
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 45,
+      "fat": 36,
+      "carbohydrates": 2,
+      "sugar": 0,
+      "fiber": 0
+    }
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": "きのこのリゾット",
+    "description": "クリーミーで濃厚なイタリアの米料理。きのこの旨みとチーズのコクが絶妙にマッチします。",
+    "servings": 2,
+    "cookingTime": 30,
+    "category": "主食",
+    "tags": ["主食", "洋食", "本格", "クリーミー"],
+    "imageUrl": "https://images.unsplash.com/photo-1593504049359-74330189a345?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "米",
+        "amount": "1合",
+        "notes": "洗わない"
+      },
+      {
+        "name": "しめじ",
+        "amount": "100g"
+      },
+      {
+        "name": "マッシュルーム",
+        "amount": "100g",
+        "notes": "薄切り"
+      },
+      {
+        "name": "玉ねぎ",
+        "amount": "1/2個",
+        "notes": "みじん切り"
+      },
+      {
+        "name": "白ワイン",
+        "amount": "50ml"
+      },
+      {
+        "name": "チキンブイヨン",
+        "amount": "500ml"
+      },
+      {
+        "name": "粉チーズ",
+        "amount": "大さじ4"
+      },
+      {
+        "name": "バター",
+        "amount": "30g"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "鍋にバターを熱し、玉ねぎを炒める。"
+      },
+      {
+        "order": 2,
+        "description": "米を加えて透き通るまで炒める。"
+      },
+      {
+        "order": 3,
+        "description": "白ワインを加えて煮詰める。"
+      },
+      {
+        "order": 4,
+        "description": "ブイヨンを少しずつ加えながら20分煮る。"
+      },
+      {
+        "order": 5,
+        "description": "きのこと粉チーズを加えて混ぜる。"
+      }
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 14,
+      "fat": 18,
+      "carbohydrates": 64,
+      "sugar": 4,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "grilled-vegetables",
+    "name": "グリル野菜",
+    "description": "ズッキーニ、パプリカ、ナスなど色とりどりの野菜をグリルした健康的な副菜。オリーブオイルと塩だけのシンプルな味付け。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "副菜",
+    "tags": ["副菜", "野菜", "洋食", "ヘルシー"],
+    "imageUrl": "https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "ズッキーニ",
+        "amount": "1本",
+        "notes": "1cm厚さの輪切り"
+      },
+      {
+        "name": "パプリカ（赤・黄）",
+        "amount": "各1/2個",
+        "notes": "大きめに切る"
+      },
+      {
+        "name": "ナス",
+        "amount": "1本",
+        "notes": "1cm厚さの輪切り"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ3"
+      },
+      {
+        "name": "塩・黒胡椒",
+        "amount": "適量"
+      },
+      {
+        "name": "バルサミコ酢",
+        "amount": "お好みで"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "野菜にオリーブオイルと塩胡椒をまぶす。"
+      },
+      {
+        "order": 2,
+        "description": "グリルパンまたはフライパンを強火で熱する。"
+      },
+      {
+        "order": 3,
+        "description": "野菜を並べて片面3分ずつ焼く。"
+      },
+      {
+        "order": 4,
+        "description": "お好みでバルサミコ酢をかける。"
+      }
+    ],
+    "nutrition": {
+      "calories": 180,
+      "protein": 3,
+      "fat": 14,
+      "carbohydrates": 14,
+      "sugar": 8,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "caprese-salad",
+    "name": "カプレーゼ",
+    "description": "トマトとモッツァレラチーズのシンプルなイタリアンサラダ。バジルとオリーブオイルの風味が絶品です。",
+    "servings": 2,
+    "cookingTime": 5,
+    "category": "副菜",
+    "tags": ["副菜", "時短", "洋食", "サラダ"],
+    "imageUrl": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "トマト",
+        "amount": "2個",
+        "notes": "薄切り"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "1個",
+        "notes": "薄切り"
+      },
+      {
+        "name": "バジル",
+        "amount": "適量"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ2"
+      },
+      {
+        "name": "塩・黒胡椒",
+        "amount": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "トマトとチーズを交互に並べる。"
+      },
+      {
+        "order": 2,
+        "description": "バジルを散らす。"
+      },
+      {
+        "order": 3,
+        "description": "オリーブオイルをかけ、塩胡椒をふる。"
+      }
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 12,
+      "fat": 22,
+      "carbohydrates": 8,
+      "sugar": 6,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "pizza-margherita",
+    "name": "マルゲリータピザ",
+    "description": "トマトソース、モッツァレラチーズ、バジルのシンプルなイタリアンピザ。市販の生地で手軽に作れます。",
+    "servings": 2,
+    "cookingTime": 20,
+    "category": "主食",
+    "tags": ["主食", "洋食", "イタリアン", "人気"],
+    "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+    "ingredients": [
+      {
+        "name": "ピザ生地",
+        "amount": "1枚",
+        "notes": "市販のもの"
+      },
+      {
+        "name": "トマトソース",
+        "amount": "大さじ4"
+      },
+      {
+        "name": "モッツァレラチーズ",
+        "amount": "100g",
+        "notes": "薄切り"
+      },
+      {
+        "name": "バジル",
+        "amount": "適量"
+      },
+      {
+        "name": "オリーブオイル",
+        "amount": "大さじ1"
+      }
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "description": "ピザ生地にトマトソースを塗る。"
+      },
+      {
+        "order": 2,
+        "description": "チーズを均等にのせる。"
+      },
+      {
+        "order": 3,
+        "description": "200度のオーブンで12分焼く。"
+      },
+      {
+        "order": 4,
+        "description": "バジルとオリーブオイルをかけて完成。"
+      }
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 22,
+      "fat": 24,
+      "carbohydrates": 54,
+      "sugar": 6,
+      "fiber": 3
+    }
+  }
+]

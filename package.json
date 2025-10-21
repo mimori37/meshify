@@ -1,0 +1,30 @@
+{
+  "name": "every",
+  "version": "1.0.0",
+  "description": "▼課題概要 以下の要件を満たすシステムを開発してください。 使用するプログラミング言語は好きなものを選んでください。AIの利用は許可します。 提出されたコードは、技術選考に利用する他、面接の中で質問させていただくことがあります。",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/node": "^24.7.2",
+    "@types/react": "^19.2.2",
+    "next": "^15.5.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "tsx": "^4.20.6"
+  }
+}
