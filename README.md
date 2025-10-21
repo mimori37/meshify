@@ -19,7 +19,7 @@ npm run dev
 
 ### Vercel (推奨)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/YOUR_REPO)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/mimori37/meshify)
 
 1. [Vercel](https://vercel.com)でアカウント作成
 2. GitHubリポジトリをインポート
