@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import Image from 'next/image';
 
 export default function Navigation() {
   const pathname = usePathname();
@@ -18,9 +19,17 @@ export default function Navigation() {
           <div className="flex">
             <Link
               href="/"
-              className="flex items-center px-2 py-2 text-2xl font-bold text-neutral-900 tracking-tight font-outfit"
+              className="flex items-center gap-2 px-2 py-2 text-2xl font-bold text-neutral-900 tracking-tight font-outfit"
             >
-              Meshify
+              <Image
+                src="/m-logo.png"
+                alt="Meshify"
+                width={32}
+                height={32}
+                className="w-8 h-8"
+                unoptimized
+              />
+              <span>Meshify</span>
             </Link>
           </div>
           <div className="flex space-x-1">

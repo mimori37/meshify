@@ -4,7 +4,7 @@
   "description": "▼課題概要 以下の要件を満たすシステムを開発してください。 使用するプログラミング言語は好きなものを選んでください。AIの利用は許可します。 提出されたコードは、技術選考に利用する他、面接の中で質問させていただくことがあります。",
   "main": "index.js",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H 127.0.0.1",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
